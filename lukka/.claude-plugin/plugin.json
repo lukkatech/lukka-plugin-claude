@@ -1,0 +1,29 @@
+{
+  "name": "lukka",
+  "displayName": "Lukka Digital Assets Intelligence",
+  "version": "1.1.1",
+  "description": "Digital assets market intelligence plugin - 7 hosted Lukka MCP servers (pricing, refdata, AML, UDA, analytics, news, prediction markets) exposed via 13 slash commands, 3 sub-agents, and 5 skills. Lightweight: Markdown and JSON only, with all data served by Lukka's hosted servers.",
+  "author": {
+    "name": "Lukka",
+    "url": "https://lukka.tech"
+  },
+  "homepage": "https://lukka.tech",
+  "repository": "https://github.com/LukkaTech/lukka-plugin-claude",
+  "license": "MIT",
+  "keywords": ["lukka", "digital-assets", "tokenized-assets", "blockchain", "pricing", "reference-data", "compliance", "aml", "market-data", "defi", "news", "mcp", "crypto"],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/LukkaTech/lukka-plugin-claude#readme",
+  "supportUrl": "https://lukka.tech/plugin/",
+  "privacyPolicyUrl": "https://lukka.tech/privacy-policy/",
+  "termsOfServiceUrl": "https://lukka.tech/terms-of-use/",
+  "userConfig": {
+    "top_n": {
+      "type": "number",
+      "title": "Briefing size (Top N)",
+      "description": "Number of assets /briefing ranks by market cap (1-50).",
+      "default": 20,
+      "min": 1,
+      "max": 50
+    }
+  }
+}

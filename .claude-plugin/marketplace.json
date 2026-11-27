@@ -1,0 +1,17 @@
+{
+  "name": "lukka-intelligence",
+  "owner": {
+    "name": "Lukka",
+    "url": "https://lukka.tech"
+  },
+  "description": "Lukka Intelligence - official plugin marketplace for Claude Code.",
+  "plugins": [
+    {
+      "name": "lukka",
+      "source": "./lukka",
+      "description": "Digital assets market intelligence: pricing, reference data, analytics, AML/compliance, on-chain data, news intelligence, and prediction markets via Lukka's 7 hosted MCP servers. 13 slash commands, 3 sub-agents, 5 skills. Lightweight: Markdown and JSON only, with all data served by Lukka's hosted servers. All 7 servers require Lukka credentials (OAuth 2.0 via Auth0).",
+      "category": "finance",
+      "tags": ["digital-assets", "blockchain", "aml", "pricing", "news", "mcp", "crypto"]
+    }
+  ]
+}

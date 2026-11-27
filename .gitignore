@@ -1,0 +1,26 @@
+# Build artefacts
+lukka-plugin.zip
+lukka-plugin.zip.bak.*
+*.pptx
+*.pdf
+
+# Node deps (doc generators)
+node_modules/
+
+# Reference dumps (not part of plugin)
+apidocslukka.json
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Rollout helper scripts (kept locally, not shipped)
+parse_har.py
+generate-deck.py
+
+# Editor / OS
+.DS_Store
+*.swp
+.vscode/
+.idea/
